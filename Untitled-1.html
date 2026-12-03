@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Regjistrohu</title>
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="logo" href="#">Roselle</a>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html" class="active">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="register-container">
+
+            <article class="register-box">
+
+                <h1>Create Account</h1>
+                <p class="subtitle">
+                    Plotëso të dhënat për t'u regjistruar.
+                </p>
+
+                <form id="registerForm">
+
+                    <div class="form-group">
+                        <label for="fullname">Emri dhe mbiemri</label>
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Shkruaj emrin tënd"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@gmail.com"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            placeholder="Zgjidh një username"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Krijo një password"
+                            minlength="8"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">
+                            Konfirmo Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Përsërit password-in"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Gjinia</label>
+
+                        <select id="gender" name="gender" required>
+                            <option value="">Zgjidh gjininë</option>
+                            <option value="female">Femër</option>
+                            <option value="male">Mashkull</option>
+                            <option value="other">Tjetër</option>
+                        </select>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            name="terms"
+                            required>
+
+                        <label for="terms">
+                            Pranoj kushtet dhe rregullat.
+                        </label>
+                    </div>
+
+                    <button type="submit" class="register-btn">
+                        Create Account
+                    </button>
+
+                    <p class="login-link">
+                        Ke tashmë një llogari?
+                        <a href="login.html">Login</a>
+                    </p>
+
+                </form>
+
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MyWebsite. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+
+  
+</body>
+</html>
