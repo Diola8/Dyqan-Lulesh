@@ -106,7 +106,6 @@ main {
   color: #642d3d;
   font-size: 14px;
   outline: none;
-  transition: 0.3s;
 }
 
 .form-group input:focus,
@@ -128,7 +127,6 @@ main {
 }
 
 .checkbox-group input {
-  accent-color: #642d3d;
   width: 16px;
   height: 16px;
   cursor: pointer;
@@ -154,7 +152,6 @@ main {
 .register-btn:hover {
   background-color: #d9a5a5;
   color: #642d3d;
-  transform: translateY(-2px);
 }
 .login-link {
   text-align: center;
@@ -206,5 +203,20 @@ footer {
 
   .register-box h1 {
     font-size: 25px;
+  }
+
+  #registerMessage {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 15px;
+  font-weight: 600;
+  }
+
+  #registerMessage.success {
+  color: green;
+  }
+
+  #registerMessage.error {
+  color: red;
   }
 }
