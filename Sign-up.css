@@ -153,6 +153,22 @@ main {
   background-color: #d9a5a5;
   color: #642d3d;
 }
+
+#registerMessage {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 15px;
+  font-weight: 600;
+  }
+
+  #registerMessage.success {
+  color: green;
+  }
+
+  #registerMessage.error {
+  color: red;
+  }
+
 .login-link {
   text-align: center;
   margin-top: 22px;
@@ -177,7 +193,7 @@ footer {
   padding: 20px;
   font-size: 14px;
 }
-@media (max-width: 600px) {
+@media (max-width: 767px) {
   header {
     padding: 20px;
   }
@@ -203,20 +219,5 @@ footer {
 
   .register-box h1 {
     font-size: 25px;
-  }
-
-  #registerMessage {
-  text-align: center;
-  font-size: 14px;
-  margin-top: 15px;
-  font-weight: 600;
-  }
-
-  #registerMessage.success {
-  color: green;
-  }
-
-  #registerMessage.error {
-  color: red;
   }
 }
