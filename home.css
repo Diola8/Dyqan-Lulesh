@@ -1,0 +1,269 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5eee8;
+  color: #642d3d;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  background-color: #642d3d;
+  padding: 20px 8%;
+  box-shadow: 0 2px 8px rgba(100, 45, 61, 0.12);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #f5eee8;
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+}
+/* list-style: none; */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #f5eee8;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #d9a5a5;
+}
+
+/* Hero Section */
+.hero {
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 10%;
+  background-image: linear-gradient(
+    rgba(65, 35, 45, 0.45),
+    rgba(65, 35, 45, 0.45)
+  );
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  max-width: 700px;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 19px;
+  margin-bottom: 30px;
+}
+
+/* Hero Button */
+.hero-button {
+  display: inline-block;
+  background-color: #642d3d;
+  color: #f5eee8;
+  padding: 13px 28px;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.hero-button:hover {
+  background-color: #d9a5a5;
+  color: #642d3d;
+}
+/* Featured Flowers Section */
+.featured {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.featured h2,
+.why-choose-us h2 {
+  color: #642d3d;
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.flower-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.flower-card {
+  background-color: white;
+  width: 32%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.flower-card img {
+  width: 100%;
+  height: auto;
+}
+
+.flower-card h3 {
+  color: #642d3d;
+  font-size: 21px;
+  margin: 18px 10px 8px;
+}
+
+.flower-card p {
+  color: #765e65;
+  padding: 0 18px 22px;
+}
+
+/* Why Choose Us Section */
+.why-choose-us {
+  background-color: #f9e9ee;
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.features-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 35px;
+}
+
+.feature {
+  background-color: white;
+  padding: 30px 20px;
+  width: 32%;
+  border-radius: 12px;
+}
+
+.feature h3 {
+  color: #642d3d;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.feature p {
+  color: #765e65;
+}
+
+/* Shop Section */
+.shop-section {
+  padding: 70px 10%;
+  text-align: center;
+  background-color: #f5eee8;
+}
+
+.shop-section h2 {
+  color: #642d3d;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+/*Shop Button */
+.shop-button {
+  display: inline-block;
+  background-color: #642d3d;
+  color: #f5eee8;
+  padding: 13px 30px;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.shop-button:hover {
+  background-color: #d9a5a5;
+  color: #642d3d;
+}
+
+/*Footer */
+footer {
+  background-color: #642d3d;
+  color: #f5eee8;
+  text-align: center;
+  padding: 22px;
+}
+
+/* Responsive Design - Standard Phone */
+@media (max-width: 767px) {
+  header {
+    padding: 18px 5%;
+  }
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+  .hero {
+    height: 400px;
+    padding: 50px 6%;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+  .hero-content p {
+    font-size: 16px;
+  }
+  .featured,
+  .why-choose-us,
+  .shop-section {
+    padding: 50px 6%;
+  }
+  .featured h2,
+  .why-choose-us h2 {
+    font-size: 27px;
+  }
+  .flower-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .flower-card {
+    width: 100%;
+    max-width: 400px;
+  }
+  .features-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .feature {
+    width: 100%;
+    max-width: 400px;
+  }
+  .shop-section h2 {
+    font-size: 26px;
+  }
+}
