@@ -5,3 +5,4 @@ const aboutButton = document.querySelector(".about-button");
 aboutButton.addEventListener("click", function () {
   alert("Welcome to Roselle! Explore our beautiful flower collection.");
 });
+ 
