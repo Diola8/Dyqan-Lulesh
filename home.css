@@ -58,10 +58,9 @@ header {
   align-items: center;
   text-align: center;
   padding: 60px 10%;
-  background-image: linear-gradient(
-    rgba(65, 35, 45, 0.45),
-    rgba(65, 35, 45, 0.45)
-  );
+  background-image:
+    linear-gradient(rgba(65, 35, 45, 0.45), rgba(65, 35, 45, 0.45)),
+    url("0.jpg");
 
   background-position: center;
   background-size: cover;
